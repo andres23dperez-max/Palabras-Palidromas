@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.contenedor {
+    background: #1e1e1e;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    box-shadow: 0px 0px 15px gray;
+
+    animation: aparecer 0.8s ease;
+}
+
+input {
+    padding: 10px;
+    width: 250px;
+    margin: 10px;
+    border-radius: 8px;
+    border: none;
+
+     background: white;
+    color: black;
+    transition: 0.3s;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0px 0px 10px red;
+    transform: scale(1.05);
+}
+
+button {
+    padding: 10px 20px;
+    background: red;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e05858;
+    transform: scale(1.1);
+}
+
+table {
+      margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    color: black;
+}
+
+th, td {
+ padding: 10px;
+border: 2px solid rgb(255, 255, 255);
+}
+
+tr {
+    animation: slideIn 0.4s ease;
+}
+
+/* RESULTADO */
+#resultado {
+    margin-top: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* ANIMACIONES */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
